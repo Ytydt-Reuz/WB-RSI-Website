@@ -377,9 +377,15 @@ h1 .hl {
   max-width: 860px;
 }
 
-.authors span {
+.authors span,
+.authors a {
   font-weight: 500;
   white-space: nowrap;
+  color: var(--ink);
+}
+
+.authors a:hover {
+  color: var(--accent);
 }
 
 .people sup {
