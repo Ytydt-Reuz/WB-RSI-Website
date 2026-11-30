@@ -1,0 +1,97 @@
+{
+  "physical": {
+    "source_slide": 14,
+    "categories": [
+      "Best VLA",
+      "Best WAM",
+      "Cybo-Waiter",
+      "WB-RSI"
+    ],
+    "values": [
+      71.0,
+      74.0,
+      81.0,
+      90.0
+    ]
+  },
+  "simulation": {
+    "source_slide": 16,
+    "categories": [
+      "GPT-6.1 Sol without WB-RSI",
+      "GPT-6.1 Sol + WB-RSI",
+      "GLM-5.4 + WB-RSI",
+      "Kimi K3.1 Pro + WB-RSI"
+    ],
+    "values": [
+      10.0,
+      60.0,
+      40.0,
+      50.0
+    ]
+  },
+  "rounds": {
+    "source_slide": 19,
+    "categories": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "values": [
+      0.0,
+      40.0,
+      0.0,
+      0.0,
+      0.0,
+      20.0,
+      40.0,
+      0.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      40.0,
+      20.0,
+      20.0,
+      40.0,
+      40.0,
+      60.0,
+      40.0,
+      60.0,
+      60.0,
+      80.0
+    ]
+  },
+  "physical_trials_per_task": 20,
+  "physical_task_rates": [
+    90,
+    95,
+    90,
+    95,
+    80
+  ],
+  "simulation_trials_per_setting": 10,
+  "simulation_exploration_rounds": 10,
+  "recorded_round_trials": 5,
+  "kimi_name": "Kimi K3.1 Pro"
+}
