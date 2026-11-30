@@ -378,14 +378,19 @@ h1 .hl {
 }
 
 .authors span,
-.authors a {
+.authors a,
+.authors a:visited {
   font-weight: 500;
   white-space: nowrap;
   color: var(--ink);
+  text-decoration: none;
+  transition: color 0.15s ease;
 }
 
 .authors a:hover {
   color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .people sup {
