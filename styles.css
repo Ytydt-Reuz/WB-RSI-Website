@@ -423,6 +423,12 @@ h1 .hl {
   transform: translateY(-2px);
 }
 
+.author-note {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .org img.mono-dk { filter: brightness(0) invert(1); }
   :root:not([data-theme="light"]) .org img.bright-dk { filter: brightness(1.65) saturate(1.15); }
