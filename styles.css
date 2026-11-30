@@ -12,6 +12,12 @@
   --accent-soft: #e0f2fe;
   --ok: #059669;
   --warn: #e11d48;
+  --wb-c: #1e293b;
+  --wb-d: #0f172a;
+  --cyan-c: #0ea5e9;
+  --cyan-d: #0369a1;
+  --em-c: #10b981;
+  --em-d: #047857;
   --glow-1: rgba(14, 165, 233, 0.11);
   --glow-2: rgba(16, 185, 129, 0.08);
   --shadow: 0 14px 36px -18px rgba(15, 23, 42, 0.14);
@@ -37,6 +43,12 @@
     --accent-soft: #0c2636;
     --ok: #34d399;
     --warn: #fb7185;
+    --wb-c: #f8fafc;
+    --wb-d: #64748b;
+    --cyan-c: #38bdf8;
+    --cyan-d: #0284c7;
+    --em-c: #34d399;
+    --em-d: #059669;
     --glow-1: rgba(56, 189, 248, 0.13);
     --glow-2: rgba(52, 211, 153, 0.09);
     --shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.7);
@@ -59,6 +71,12 @@
   --accent-soft: #0c2636;
   --ok: #34d399;
   --warn: #fb7185;
+  --wb-c: #f8fafc;
+  --wb-d: #64748b;
+  --cyan-c: #38bdf8;
+  --cyan-d: #0284c7;
+  --em-c: #34d399;
+  --em-d: #059669;
   --glow-1: rgba(56, 189, 248, 0.13);
   --glow-2: rgba(52, 211, 153, 0.09);
   --shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.7);
@@ -252,26 +270,47 @@ section {
   transform: translateY(-1px);
 }
 
-/* ---------------- Sleek Brand Wordmark ---------------- */
+/* ---------------- 3D Brand Wordmark ---------------- */
 .word {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-family: 'Unbounded', var(--display);
+  font-weight: 900;
+  font-size: clamp(2.4rem, 4.6vw, 3.4rem);
   line-height: 1;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
   display: inline-flex;
-  align-items: baseline;
+  gap: 0.02em;
+  padding-bottom: 0.1em;
 }
 
-.word .w-wb {
-  color: var(--head);
+.word span {
+  --c: var(--wb-c);
+  --d: var(--wb-d);
+  color: var(--c);
+  text-shadow:
+    0 1px 0 var(--d),
+    0 2px 0 var(--d),
+    0 3px 0 var(--d),
+    0 4px 0 var(--d),
+    0 8px 14px rgba(15, 23, 32, 0.2);
 }
 
-.word .w-grad {
-  background: linear-gradient(115deg, var(--accent) 0%, var(--accent-2) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.word .w-cyan {
+  --c: var(--cyan-c);
+  --d: var(--cyan-d);
+}
+
+.word .w-em {
+  --c: var(--em-c);
+  --d: var(--em-d);
+}
+
+.nav-brand .word {
+  font-size: 1rem;
+  padding-bottom: 0.06em;
+}
+
+.nav-brand .word span {
+  text-shadow: 0 1px 0 var(--d), 0 2px 0 var(--d), 0 4px 8px rgba(15, 23, 32, 0.16);
 }
 
 /* ---------------- Centered Editorial Hero ---------------- */
@@ -280,7 +319,7 @@ section {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 62px 0 42px;
+  padding: 58px 0 42px;
   max-width: 920px;
   margin: 0 auto;
 }
@@ -288,19 +327,15 @@ section {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 20px 8px 10px;
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  box-shadow: var(--shadow);
-  margin-bottom: 24px;
+  gap: 16px;
+  margin-bottom: 22px;
 }
 
 .brand img {
-  width: 44px;
-  height: 44px;
+  width: clamp(58px, 6vw, 72px);
+  height: auto;
   display: block;
+  filter: drop-shadow(0 8px 18px rgba(14, 165, 233, 0.18));
 }
 
 h1 {
