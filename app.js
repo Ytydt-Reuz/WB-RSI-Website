@@ -82,6 +82,7 @@
         b.setAttribute('aria-selected', String(active));
       });
       overviewVideo.pause();
+      overviewVideo.preload = 'none';
       overviewVideo.poster = btn.dataset.poster;
       overviewVideo.src = btn.dataset.overview;
       overviewVideo.load();
