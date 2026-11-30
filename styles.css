@@ -423,6 +423,75 @@ h1 .hl {
   object-fit: contain;
 }
 
+/* ---------------- Authors & Institution Emblems ---------------- */
+.people {
+  padding: 4px 0 36px;
+}
+
+.authors {
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: var(--ink);
+  max-width: 960px;
+}
+
+.authors span {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.people sup {
+  font-size: 0.68em;
+  color: var(--accent);
+  margin-left: 1px;
+  font-weight: 700;
+}
+
+.orgs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 34px;
+  margin-top: 20px;
+}
+
+.org {
+  --slot: 46px;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  height: var(--slot);
+}
+
+.org sup {
+  font-size: 0.72rem;
+  line-height: 1;
+}
+
+.org img {
+  display: block;
+  width: auto;
+  height: var(--h, 44px);
+  align-self: center;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.org:hover img {
+  transform: translateY(-1px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .org img.mono-dk { filter: brightness(0) invert(1); }
+  :root:not([data-theme="light"]) .org img.bright-dk { filter: brightness(1.65) saturate(1.15); }
+  :root:not([data-theme="light"]) .org img.lift-dk { filter: brightness(1.38); }
+  :root:not([data-theme="light"]) .org img.hue-dk { filter: invert(1) hue-rotate(180deg) brightness(1.18); }
+}
+
+:root[data-theme="dark"] .org img.mono-dk { filter: brightness(0) invert(1); }
+:root[data-theme="dark"] .org img.bright-dk { filter: brightness(1.65) saturate(1.15); }
+:root[data-theme="dark"] .org img.lift-dk { filter: brightness(1.38); }
+:root[data-theme="dark"] .org img.hue-dk { filter: invert(1) hue-rotate(180deg) brightness(1.18); }
+
 /* ---------------- Key Stats Strip ---------------- */
 .stats {
   display: grid;
