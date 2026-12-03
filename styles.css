@@ -488,6 +488,23 @@ h1 .hl {
   box-shadow: 0 8px 22px -8px color-mix(in srgb, var(--accent) 65%, transparent);
 }
 
+.btn.btn-arxiv {
+  background: #b31b1b;
+  border-color: #b31b1b;
+  color: #ffffff;
+  box-shadow: 0 8px 22px -8px rgb(179 27 27 / 0.45);
+}
+
+.btn.btn-arxiv:hover {
+  background: #951717;
+  border-color: #951717;
+}
+
+.btn.btn-arxiv:focus-visible {
+  outline: 3px solid #b31b1b;
+  outline-offset: 3px;
+}
+
 .btn.btn-secondary {
   background: var(--surface);
   color: var(--head);
