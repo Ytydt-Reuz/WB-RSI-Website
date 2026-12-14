@@ -1060,6 +1060,55 @@ h2 {
   height: 100%;
 }
 
+/* ---------------- BibTeX ---------------- */
+.bib-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  max-width: 900px;
+}
+
+.bib-text {
+  margin: 0;
+  padding: 22px 24px;
+  overflow-x: auto;
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.bib-copy {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--head);
+  font: 600 0.78rem var(--font);
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.bib-copy svg {
+  width: 14px;
+  height: 14px;
+}
+
+.bib-copy:hover,
+.bib-copy.copied {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 /* ---------------- Abstract & Footer ---------------- */
 #paper .links {
   justify-content: flex-start;

@@ -246,4 +246,30 @@
   }
 
   renderTrendChart();
+
+  /* ---------------- BibTeX copy ---------------- */
+  const bibBtn = document.getElementById('bibCopy');
+  const bibText = document.getElementById('bibText');
+  if (bibBtn && bibText) {
+    const label = bibBtn.querySelector('span');
+    bibBtn.addEventListener('click', async () => {
+      const text = bibText.textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      bibBtn.classList.add('copied');
+      label.textContent = 'Copied';
+      setTimeout(() => {
+        bibBtn.classList.remove('copied');
+        label.textContent = 'Copy';
+      }, 1600);
+    });
+  }
 })();
